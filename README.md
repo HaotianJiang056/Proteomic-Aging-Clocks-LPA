@@ -30,7 +30,7 @@ The repository is organized into three core modules, each with its own specific 
 * `04_weighted_lasso_modeling.py`: Trains clocks using weighted L1-penalties and computes standardized AgeGaps.
 * **README**: Mathematical definition of weighted penalties and the OLS-adjustment logic for AgeGap.
 
-### 📂 [/LightGBM/](./LightGBM/)
+### 📂 [/LightGBM/](./LIGHTGBM/)
 *Focus: Nonlinear aging clocks with hybrid feature selection.*
 * `05_lightgbm_pipeline.py`: Combines Boruta feature selection for LPA-derived proteins with the fixed inclusion of validated markers from Oh et al. (2025).
 * **README**: Explanation of Bayesian hyperparameter optimization via Optuna and the implementation of nonlinear gradient-boosted trees.
